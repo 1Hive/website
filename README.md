@@ -1,3 +1,7 @@
+# Historical 1Hive website
+
+This repository is no longer maintained. Visit [1hive.org](https://1hive.org/) for the current site and [1hive.org/wiki](https://1hive.org/wiki) for the community wiki. The former 1Hive smart contract bug bounty is retired.
+
 # Contribution Guide
 
 
